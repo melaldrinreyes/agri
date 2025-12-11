@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Admin",
+    "email": "admin@agrisense.test",
+    "password": "$2a$10$2jKOnSSjIunQRVq2sOE2/ekBaOwFwmubiNN.HaZQUaITJHYyKeMDy",
+    "role": "user"
+  },
+  {
+    "name": "user1",
+    "email": "user1@gmail.com",
+    "password": "$2a$10$QcYnkt4BsNsS9SuAV4grueQz0wPm5Ea/WaS5/qswyFmeTqhjAMrcW",
+    "role": "farmer"
+  }
+]
